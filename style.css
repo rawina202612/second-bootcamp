@@ -1,0 +1,95 @@
+.ul{
+    gap: 100px;
+    display: flex;
+    list-style-type: none;
+}
+.btn{
+    background-color: black;
+    color: white;
+    border-radius: 12px;
+}
+.button{
+    background-color: white;
+    border-radius: 12px;
+}
+.sp{
+    background-color:whitesmoke;
+    border-radius: 12px;
+    width: 260px;
+}
+.here{ display: flex;
+gap: 1rem;
+justify-content: center;
+
+}
+.herosection{
+    text-align: center;
+}
+/* section 2 */
+.yet{
+    display: flex;
+    justify-content: space-between;
+}
+.text{
+    background-color: black;
+    color: white;
+    border-radius: 12px;
+}
+.section3{
+    background-color: lightgrey;
+    border-radius: 12px;
+    width: 600px;
+    height: 400px;
+    padding: 12px;
+}
+
+.section4{
+    background-color: lightgrey;
+    border-radius: 12px;
+    width: 300px;
+    height: 400px;
+    padding: 12px;
+}
+.section5{
+    background-color: lightgrey;
+    border-radius: 12px;
+    width: 300px;
+    height: 350px;
+    padding: 12px;
+}
+.card{
+    background-color: white;
+    border-radius: 12px;
+    width: 400px;
+}
+.section6{
+    background-color: lightgray;
+    width: 350px;
+    height: 450px;
+    border-radius: 12px;
+}
+.he{
+    display: flex;
+gap: 3rem;
+}
+.oh{
+ background-color:lightgray;
+    width: 300px;
+    height: 230px;
+    border-radius: 12px;   
+    padding: 12px;
+}
+.div{
+    display: flex;
+    gap: 1rem;
+}
+.gul{
+    color: white;
+    padding: 12px;
+  
+}
+.li{
+    color: white;
+    padding: 15px;
+    list-style-type: none;
+}
